@@ -1,6 +1,6 @@
 format: readme-art
 version: "0.1"
-theme: paper
+theme: terminal
 identity:
   github: twansolo
   name: Ethan Jordan
@@ -8,8 +8,8 @@ identity:
 components:
   - type: identity
   - type: contribution-art
-    style: blueprint
-    palette: paper
+    style: matrix
+    palette: terminal
     year: live
   - type: text
     text: I build reliable infrastructure, developer tools, and the open ART format for visual developer identity.
