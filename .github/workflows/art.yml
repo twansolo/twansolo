@@ -1,10 +1,10 @@
 name: Compile README.art
 on:
   pull_request:
-    paths: [README.art, .github/workflows/art.yml, README.md, art.svg]
+    paths: [README.art, identity-map.json, scripts/identity-art.cjs, .github/workflows/art.yml, README.md, art.svg]
   push:
     branches: [main]
-    paths: [README.art, .github/workflows/art.yml]
+    paths: [README.art, identity-map.json, scripts/identity-art.cjs, .github/workflows/art.yml]
   workflow_dispatch:
 
 permissions:
@@ -39,8 +39,9 @@ jobs:
           output: .
           hosted: 'true'
           overwrite: 'true'
+      - name: Apply combined public identity to hosted artwork
+        run: node scripts/identity-art.cjs
       - name: Commit generated README and reference SVG
-        if: steps.art.outputs.changed == 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

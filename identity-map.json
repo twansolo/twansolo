@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "name": "Ethan Jordan",
+  "primary": "github:twansolo",
+  "accounts": [
+    {
+      "provider": "github",
+      "handle": "twansolo"
+    },
+    {
+      "provider": "github",
+      "handle": "ethan-arreya"
+    }
+  ]
+}

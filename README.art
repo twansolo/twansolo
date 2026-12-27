@@ -16,6 +16,14 @@ components:
   - type: text
     text: This profile is authored in README.art and compiled to Markdown. I am building CommitPress in public, starting with my own developer identity.
   - type: text
+    text: My Matrix artwork combines public daily activity from my personal and work GitHub accounts. Counts are summed, not deduplicated.
+  - type: links
+    links:
+      - label: GitHub work profile - ethan-arreya
+        url: https://github.com/ethan-arreya
+      - label: Explore my combined developer identity
+        url: https://readme.commit.press/identity?primary=twansolo&alias=ethan-arreya&name=Ethan+Jordan
+  - type: text
     text: Join the First 100 Developers campaign. I am offering selected developers a free personalized print-ready PDF based on their public GitHub contributions. No purchase or review required.
   - type: links
     links:
@@ -31,3 +39,4 @@ components:
         url: https://marketplace.visualstudio.com/items?itemName=commitpress.readme-art
       - label: View this profile's README.art source
         url: https://github.com/twansolo/twansolo/blob/main/README.art
+
