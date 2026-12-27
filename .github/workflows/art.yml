@@ -1,0 +1,50 @@
+name: Compile README.art
+on:
+  pull_request:
+    paths: [README.art, .github/workflows/art.yml, README.md, art.svg]
+  push:
+    branches: [main]
+    paths: [README.art, .github/workflows/art.yml]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: art-profile-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  validate:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: twansolo/readme-art@1367d0a17d813cfb73f37e9f66a4068ca77e7c35 # v1.0.0
+        with:
+          mode: validate
+
+  publish:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: twansolo/readme-art@1367d0a17d813cfb73f37e9f66a4068ca77e7c35 # v1.0.0
+        id: art
+        with:
+          output: .
+          hosted: 'true'
+          overwrite: 'true'
+      - name: Commit generated README and reference SVG
+        if: steps.art.outputs.changed == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- README.md art.svg
+          git diff --cached --quiet && exit 0
+          git commit -m "chore: compile README.art"
+          git push

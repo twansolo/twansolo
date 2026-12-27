@@ -1,0 +1,29 @@
+format: readme-art
+version: "0.1"
+theme: paper
+identity:
+  github: twansolo
+  name: Ethan Jordan
+  title: Cloud & Site Reliability Engineer | Founder of CommitPress
+components:
+  - type: identity
+  - type: contribution-art
+    style: blueprint
+    palette: paper
+    year: live
+  - type: text
+    text: I build reliable infrastructure, developer tools, and the open ART format for visual developer identity.
+  - type: text
+    text: This profile is authored in README.art and compiled to Markdown. I am building CommitPress in public, starting with my own developer identity.
+  - type: links
+    links:
+      - label: Create your own README.art
+        url: https://readme.commit.press
+      - label: CommitPress
+        url: https://commit.press
+      - label: Explore the ART specification and source
+        url: https://github.com/twansolo/readme-art
+      - label: Install the ART VS Code extension
+        url: https://marketplace.visualstudio.com/items?itemName=commitpress.readme-art
+      - label: View this profile's README.art source
+        url: https://github.com/twansolo/twansolo/blob/main/README.art
