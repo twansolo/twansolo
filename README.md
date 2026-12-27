@@ -10,6 +10,9 @@ I build reliable infrastructure, developer tools, and the open ART format for vi
 
 This profile is authored in README\.art and compiled to Markdown\. I am building CommitPress in public, starting with my own developer identity\.
 
+Join the First 100 Developers campaign\. I am offering selected developers a free personalized print\-ready PDF based on their public GitHub contributions\. No purchase or review required\.
+
+- [First 100 Developers \- apply for free artwork](https://commit.press/first-100?ref=github)
 - [Create your own README\.art](https://readme.commit.press/)
 - [CommitPress](https://commit.press/)
 - [Explore the ART specification and source](https://github.com/twansolo/readme-art)
