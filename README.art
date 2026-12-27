@@ -1,6 +1,9 @@
 format: readme-art
-version: "0.1"
+version: "0.4"
 theme: terminal
+experience:
+  preset: terminal
+  layout: dashboard
 identity:
   github: twansolo
   name: Ethan Jordan

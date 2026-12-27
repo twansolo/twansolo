@@ -22,7 +22,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
-      - uses: twansolo/readme-art@1367d0a17d813cfb73f37e9f66a4068ca77e7c35 # v1.0.0
+      - uses: twansolo/readme-art@6c3f04713912a440c63457b735689a204fe23626 # ART 0.4 profile experiences
         with:
           mode: validate
 
@@ -33,7 +33,7 @@ jobs:
       contents: write
     steps:
       - uses: actions/checkout@v4
-      - uses: twansolo/readme-art@1367d0a17d813cfb73f37e9f66a4068ca77e7c35 # v1.0.0
+      - uses: twansolo/readme-art@6c3f04713912a440c63457b735689a204fe23626 # ART 0.4 profile experiences
         id: art
         with:
           output: .

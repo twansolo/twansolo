@@ -1,3 +1,5 @@
+![Profile experience for Ethan Jordan](./art.svg)
+
 # Ethan Jordan
 
 Cloud &amp; Site Reliability Engineer \| Founder of CommitPress
