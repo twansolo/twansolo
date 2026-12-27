@@ -23,4 +23,3 @@ Join the First 100 Developers campaign\. I am offering selected developers a fre
 - [Explore the ART specification and source](https://github.com/twansolo/readme-art)
 - [Install the ART VS Code extension](https://marketplace.visualstudio.com/items?itemName=commitpress.readme-art)
 - [View this profile's README\.art source](https://github.com/twansolo/twansolo/blob/main/README.art)
-
