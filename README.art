@@ -41,5 +41,5 @@ components:
       - label: Install the ART VS Code extension
         url: https://marketplace.visualstudio.com/items?itemName=commitpress.readme-art
       - label: View this profile's README.art source
-        url: https://github.com/twansolo/twansolo/blob/main/README.art
+        url: https://github.com/twansolo/twansolo/blob/main/README.art#art-everywhere=terminal
 
